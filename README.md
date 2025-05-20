@@ -1,30 +1,75 @@
-# Phishing awareness page
+🎣 Phishing Awareness by Satender Kumar
+MITRE ATT&CK ID: T1566 – Phishing
+Stay alert. Stay aware. Don't take the bait.
 
-*Automatically synced with your [v0.dev](https://v0.dev) deployments*
+Live Project :- https://kzmjk5l22es3lodcgfhf.lite.vusercontent.net/
 
-[![Deployed on Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-black?style=for-the-badge&logo=vercel)](https://vercel.com/satender-kumars-projects-f3d3d991/v0-phishing-awareness-page)
-[![Built with v0](https://img.shields.io/badge/Built%20with-v0.dev-black?style=for-the-badge)](https://v0.dev/chat/projects/sJ0MC9daeeZ)
+🍕 "Congrats! You've won a FREE Pizza for Life!"
+Just enter your password, SSN, credit card, pet’s name, and... blood type.
+😅 Sounds suspicious? It should.
 
-## Overview
+🎭 What This Project Teaches
+This interactive phishing awareness demo simulates realistic email-based social engineering attacks. It breaks down how phishing works, what red flags to look for, and how to respond safely — all while aligning with MITRE ATT&CK.
 
-This repository will stay in sync with your deployed chats on [v0.dev](https://v0.dev).
-Any changes you make to your deployed app will be automatically pushed to this repository from [v0.dev](https://v0.dev).
+✅ Built for security education and phishing simulations
 
-## Deployment
+🚨 Phishing Scenarios Covered
+Scenario	Description	MITRE Ref
+Too Good To Be True	Fake Netflix hack alert with urgent CTA	T1566.001
+Grandma Gets a Phish	"You've won an iPhone 20 Pro Max Plus Deluxe..."	T1566
+The Fake Invoice	Invoice scam with typo'd sender domain	T1566
+The CEO Request	Gift card fraud posing as company CEO	T1534
+The Bank Emergency	Account locked notice from fake bank	T1566
 
-Your project is live at:
+🧠 Spot the Red Flags
+🚩 Urgent action required
 
-**[https://vercel.com/satender-kumars-projects-f3d3d991/v0-phishing-awareness-page](https://vercel.com/satender-kumars-projects-f3d3d991/v0-phishing-awareness-page)**
+🚩 Emotional manipulation
 
-## Build your app
+🚩 Typos or strange grammar
 
-Continue building your app on:
+🚩 Suspicious links/domains
 
-**[https://v0.dev/chat/projects/sJ0MC9daeeZ](https://v0.dev/chat/projects/sJ0MC9daeeZ)**
+🚩 Generic greetings (e.g., "Dear User")
 
-## How It Works
+🚩 Requests for sensitive info
 
-1. Create and modify your project using [v0.dev](https://v0.dev)
-2. Deploy your chats from the v0 interface
-3. Changes are automatically pushed to this repository
-4. Vercel deploys the latest version from this repository
+🛡️ How to Stay Safe
+✅ Verify URLs before clicking
+
+✅ Don’t trust urgent emails blindly
+
+✅ Enable 2FA on your accounts
+
+✅ Never give out personal info unless 100% verified
+
+✅ Contact the sender through official channels
+
+🧪 Interactive Tools
+🎮 Spot the Phish Game – Test your detection skills
+
+📩 Email Inspector – Analyze email headers and URLs
+
+🧰 Training Scenarios – Role-based phishing challenges
+
+🧠 Advanced Security Tips
+🔐 Zero Trust Architecture – Never trust, always verify
+
+✉️ DMARC, SPF, DKIM – Email authentication best practices
+
+☁️ Cloud Security Audits – Secure your SaaS platforms
+
+🤖 AI-Powered Detection – Spot advanced phishing patterns
+
+👨‍💻 About the Author
+Satender Kumar
+Information Security Analyst | Cloud Security | SIEM | Threat Detection
+
+I build security awareness tools, hands-on labs, and real-world simulations to help people recognize and respond to cyber threats effectively.
+
+
+📬 Contact & Collaborate
+Got a security project, training initiative, or awareness campaign in mind?
+
+📞 +1 (226) 637-****
+📅 Schedule a call
